@@ -1,0 +1,11 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+computations.m
+slprj/
+codegen/
+*.mat
+# OS
+Thumbs.db
+.DS_Store
