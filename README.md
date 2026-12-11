@@ -37,7 +37,7 @@ $$
 
 ### The odometry "banana"
 
-![Odometry banana](results/banana.png)
+![Odometry banana](results/banana_odometry_alpha_std.png)
 
 A single nominal odometry command is applied to the same initial pose 2000 times, each time with a different noise sample. When heading noise dominates, the resulting distribution is not an ellipse but a **curved "banana"**: a Gaussian uncertainty on the heading $\theta$ is mapped through the nonlinear functions $\cos\theta$ and $\sin\theta$.
 
